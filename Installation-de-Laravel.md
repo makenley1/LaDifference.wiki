@@ -1,1 +1,1 @@
-## Laravel utilise ** Composer ** pour gérer ses dépendances. Donc, avant d'utiliser Laravel, assurez-vous que Composer est installé sur votre machine.
+## Laravel utilise **Composer** pour gérer ses dépendances. Donc, avant d'utiliser Laravel, assurez-vous que Composer est installé sur votre machine.
